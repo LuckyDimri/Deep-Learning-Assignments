@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 Numpy, Pandas, and Matplotlib Assignment
 This project contains a complete solution to practice exercises involving Numpy, Pandas, and Matplotlib using provided datasets, all organized in a single Jupyter Notebook.
 Contents
@@ -24,7 +23,3 @@ https://github.com/LuckyDimri/Deep-Learning-Assignments
 Author
 Shashank Dimri
 Shashanklucky190@gmail.com
-=======
-# Deep-Learning-Assignments
-Here , my projects/assignments will be submitted
->>>>>>> 498af50e5550a00c10b8ab4d2fd18986da357dc1
